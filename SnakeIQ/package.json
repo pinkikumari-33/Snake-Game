@@ -1,0 +1,11 @@
+{
+  "name": "snakeiq",
+  "version": "0.4.0",
+  "private": true,
+  "scripts": {
+    "build": "g++ -std=c++11 -O2 -static engine_main.cpp Snake.cpp Fruit.cpp GameEngine.cpp AI.cpp Race.cpp -o snake-engine",
+    "start": "node server/server.js",
+    "test": "node --test tests/api.test.js"
+  },
+  "dependencies": { "express": "^4.21.2" }
+}
