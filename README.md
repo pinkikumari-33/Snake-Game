@@ -22,12 +22,39 @@ SnakeIQ is an interactive Snake game powered by a C++ game engine and a Node.js 
   
 ## Demo Images
 
-## Normal Game Play
-<img width="1213" height="997" alt="Screenshot 2026-12-30 212241" src="https://github.com/user-attachments/assets/3eddccff-f995-44ba-97e4-a6de28a649a0" />
+### SnakeIQ Gameplay
 
-## Algorithmic Race
-<img width="1197" height="948" alt="Screenshot 2026-12-30 212251" src="https://github.com/user-attachments/assets/60b209b2-f72c-4d92-a634-c594171ec18d" />
-<img width="1196" height="882" alt="Screenshot 2026-12-30 212455" src="https://github.com/user-attachments/assets/87b8c8c6-d446-48ba-a59a-1bb33eb8f88c" />
+<table>
+  <tr>
+    <th colspan="2">Normal Gameplay</th>
+  </tr>
+  <tr>
+    <td width="50%">
+      <img src="https://github.com/user-attachments/assets/3eddccff-f995-44ba-97e4-a6de28a649a0" width="100%" />
+    </td>
+    <td width="50%">
+      <img src="https://github.com/user-attachments/assets/f1018ea7-4262-49e7-b87d-422f3ab2ea4a" width="100%" />
+    </td>
+  </tr>
+  <tr>
+    <th colspan="2">Algorithmic Race</th>
+  </tr>
+  <tr>
+    <td width="50%">
+      <img src="https://github.com/user-attachments/assets/60b209b2-f72c-4d92-a634-c594171ec18d" width="100%" />
+    </td>
+    <td width="50%">
+      <img src="https://github.com/user-attachments/assets/87b8c8c6-d446-48ba-a59a-1bb33eb8f88c" width="100%" />
+    </td>
+  </tr>
+</table>
+
+
+
+
+https://github.com/user-attachments/assets/40fe401a-85d2-48fe-8c39-9ab9a4c395ff
+
+
 
 ## Project Structure
 
