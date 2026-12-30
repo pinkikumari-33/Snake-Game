@@ -19,6 +19,15 @@ SnakeIQ is an interactive Snake game powered by a C++ game engine and a Node.js 
 - **Backend:** Node.js, Express.js
 - **AI Algorithms:** BFS, A*, Dijkstra-style search, loop-based navigation
 - **Testing:** Node.js test runner, C++ tests
+  
+## Demo Images
+
+## Normal Game Play
+<img width="1213" height="997" alt="Screenshot 2026-12-30 212241" src="https://github.com/user-attachments/assets/3eddccff-f995-44ba-97e4-a6de28a649a0" />
+
+## Algorithmic Race
+<img width="1197" height="948" alt="Screenshot 2026-12-30 212251" src="https://github.com/user-attachments/assets/60b209b2-f72c-4d92-a634-c594171ec18d" />
+<img width="1196" height="882" alt="Screenshot 2026-12-30 212455" src="https://github.com/user-attachments/assets/87b8c8c6-d446-48ba-a59a-1bb33eb8f88c" />
 
 ## Project Structure
 
