@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SnakeIQ</title>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="home">
+    <h1>SnakeIQ</h1>
+    <nav><a href="#home">Home</a><a href="race.html">Algorithm race</a><a href="#analytics">Analytics</a></nav>
+  </header>
+
+  <main>
+    <section>
+      <div class="controls">
+        <label>Speed <select id="speed"><option value="160">Slow</option><option value="90" selected>Medium</option><option value="45">Fast</option><option value="16">Turbo</option></select></label>
+        <label><input type="checkbox" id="showPath" checked> Show planned route</label>
+      </div>
+      <canvas id="board" width="1440" height="600" aria-label="Snake game board"></canvas>
+      <div class="controls">
+        <button id="start">Start</button>
+        <button id="pause">Pause</button>
+        <button id="restart">Restart</button>
+        <button id="end">End</button>
+      </div>
+    </section>
+
+    <aside>
+      <dl>
+        <dt>Score</dt><dd id="score" class="big">0</dd>
+        <dt>Food collected</dt><dd id="food">0</dd>
+        <dt>Status</dt><dd id="status" role="status">Press Start</dd>
+        <dt>Direction</dt><dd id="direction">–</dd>
+        <dt>Decision time</dt><dd id="time">–</dd>
+        <dt>Strategy</dt><dd id="path">–</dd>
+      </dl>
+    </aside>
+  </main>
+
+  <section id="analytics">
+    <h2>Analytics</h2>
+    <table><tbody id="stats"></tbody></table>
+  </section>
+  <script src="app.js"></script>
+</body>
+</html>

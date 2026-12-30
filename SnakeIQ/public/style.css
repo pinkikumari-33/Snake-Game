@@ -1,0 +1,26 @@
+:root { --bg: #07120f; --panel: #0e201a; --line: #1e3d31; --text: #e4f5ec; --dim: #8fb3a2; --neon: #39ff88; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0 auto; max-width: 1100px; padding: 16px; background: var(--bg); color: var(--text); font: 16px/1.5 system-ui, sans-serif; }
+h1, h2, .big, button { font-family: "Chakra Petch", system-ui, sans-serif; }
+h1 { margin: 0; color: var(--neon); }
+header, nav, .controls { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; }
+header { justify-content: space-between; margin-bottom: 16px; }
+a { color: var(--dim); }
+main { display: grid; grid-template-columns: minmax(0, 1fr) 220px; gap: 16px; }
+canvas { display: block; width: 100%; margin: 12px 0; border: 2px solid var(--line); border-radius: 6px; background: #030a08; }
+aside, #analytics { background: var(--panel); border-radius: 12px; padding: 16px; }
+#analytics { margin-top: 16px; }
+dl { margin: 0; }
+dt, .controls span, #analytics p { color: var(--dim); font-size: 14px; }
+dd { margin: 0 0 12px; }
+.big { font-size: 48px; line-height: 1.1; color: var(--neon); }
+button, select { padding: 8px 16px; border: 1px solid var(--line); border-radius: 8px; background: var(--panel); color: var(--text); font-size: 15px; }
+button { cursor: pointer; transition: border-color .15s; }
+button:hover { border-color: var(--neon); }
+#start { background: var(--neon); color: var(--bg); font-weight: 700; }
+:focus-visible { outline: 2px solid var(--neon); outline-offset: 2px; }
+@media (max-width: 720px) { main { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+table { width: 100%; max-width: 520px; margin-bottom: 12px; border-collapse: collapse; }
+th, td { padding: 4px 8px; border-bottom: 1px solid var(--line); text-align: left; }
