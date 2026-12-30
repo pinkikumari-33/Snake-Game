@@ -11,9 +11,11 @@
 static std::string field(const std::string &json, const std::string &key)
 {
     size_t p = json.find("\"" + key + "\":");
-    if (p == std::string::npos) return "";
+    if (p == std::string::npos)
+        return "";
     p += key.size() + 3;
-    if (json[p] == '"') p++;
+    if (json[p] == '"')
+        p++;
     return json.substr(p, json.find_first_of("\",}", p) - p);
 }
 
@@ -38,7 +40,8 @@ int main()
         AIResult ai;
         if (cmd == "race")
         {
-            if (field(line, "reset") == "true") race.reset((unsigned)std::atoi(field(line, "seed").c_str()));
+            if (field(line, "reset") == "true")
+                race.reset((unsigned)std::atoi(field(line, "seed").c_str()));
             std::cout << "{\"id\":" << std::atoi(field(line, "id").c_str()) << ",\"state\":"
                       << race.step(std::atoi(field(line, "moves").c_str())) << "}" << std::endl;
             continue;
@@ -48,7 +51,8 @@ int main()
             game.reset();
             paused = false;
         }
-        else if (cmd == "pause") paused = !paused;
+        else if (cmd == "pause")
+            paused = !paused;
         else if (cmd == "ai" && !paused && !game.gameOver)
         {
             ai = findBestMove(game);
@@ -60,11 +64,15 @@ int main()
         out << std::boolalpha << "{\"id\":" << std::atoi(field(line, "id").c_str())
             << ",\"state\":{\"width\":" << game.width << ",\"height\":" << game.height
             << ",\"snake\":[" << point(game.snake.head);
-        for (const Point &p : game.snake.tail) out << "," << point(p);
+
+        for (const Point &p : game.snake.tail)
+            out << "," << point(p);
         out << "],\"food\":" << point(game.fruit.pos) << ",\"score\":" << game.score
             << ",\"direction\":\"" << names[game.snake.dir] << "\",\"gameOver\":" << game.gameOver
             << ",\"paused\":" << paused << ",\"aiPath\":[";
-        for (size_t i = 0; i < ai.path.size(); i++) out << (i ? "," : "") << point(ai.path[i]);
+            
+        for (size_t i = 0; i < ai.path.size(); i++)
+            out << (i ? "," : "") << point(ai.path[i]);
         out << "],\"pathFound\":" << ai.found << ",\"survival\":" << ai.survival
             << ",\"decisionTimeMs\":" << ai.timeMs << "}}";
         std::cout << out.str() << std::endl; // endl flushes, so Node gets it at once

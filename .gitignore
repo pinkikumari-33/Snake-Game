@@ -35,3 +35,7 @@ npm-debug.log*
 # Temporary files
 *.tmp
 *.bak
+
+
+snake-engine
+snake-engine.exe

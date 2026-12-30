@@ -1,22 +1,52 @@
 <!doctype html>
 <html lang="en">
+
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>SnakeIQ algorithm race</title>
-  <link rel="stylesheet" href="style.css">
-  <style>#lanes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; } ol { columns: 2; } @media (max-width: 720px) { #lanes { grid-template-columns: 1fr; } }</style>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SnakeIQ algorithm race</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        #lanes {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 16px;
+        }
+
+        ol {
+            columns: 2;
+        }
+
+        @media (max-width: 720px) {
+            #lanes {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
 </head>
+
 <body>
-  <header><h1>Algorithm race</h1><nav><a href="index.html">Back to game</a></nav></header>
-  <div class="controls">
-    <label>Race time <select id="time"><option value="30">30 seconds</option><option value="60" selected>1 minute</option><option value="180">3 minutes</option></select></label>
-    <label>Speed <select id="moves"><option value="1">Watch</option><option value="4" selected>Fast</option><option value="20">Turbo</option></select></label>
-    <button id="start">Start race</button>
-    <button id="end">End race</button>
-  </div>
-  <p id="status" role="status">The highest single-game score wins.</p>
-  <div id="lanes"></div>
-  <script src="race.js"></script>
+    <header>
+        <h1>Algorithm race</h1>
+        <nav><a href="index.html">Back to game</a></nav>
+    </header>
+    <div class="controls">
+        <label>Race time <select id="time">
+                <option value="30">30 seconds</option>
+                <option value="60" selected>1 minute</option>
+                <option value="180">3 minutes</option>
+            </select></label>
+        <label>Speed <select id="moves">
+                <option value="1">Watch</option>
+                <option value="4" selected>Fast</option>
+                <option value="20">Turbo</option>
+            </select></label>
+        <button id="start">Start race</button>
+        <button id="end">End race</button>
+    </div>
+    <p id="status" role="status">The highest single-game score wins.</p>
+    <div id="lanes"></div>
+    <script src="race.js"></script>
 </body>
+
 </html>

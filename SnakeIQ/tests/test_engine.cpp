@@ -7,7 +7,8 @@ int main()
 {
     GameEngine g(10, 10); // Wall collision
     g.setDirection(Snake::RIGHT);
-    for (int i = 0; i < 5; i++) g.step();
+    for (int i = 0; i < 5; i++)
+        g.step();
     assert(g.gameOver);
 
     g.reset(); // Reset, food, growth, reverse
